@@ -24,4 +24,4 @@ Where things are (don't show until they've looked): data["features"] is a list, 
 The time is milliseconds since 1970 (a Unix timestamp): datetime.fromtimestamp(ms / 1000), which is in the file's hint. They haven't seen datetime yet; the hint is enough.
 One-line answer: max(data["features"], key=lambda q: q["properties"]["mag"]). That's lambda and key= from week 3, on real data.
 Fast finishers: print the url field too, and open it: USGS has a page for every quake with a map.
-Solution (instructor only): 04_quakes_solution.py.
+Solution: ~/mpcs/2026/lectures/instructor/week5/04_quakes_solution.py.

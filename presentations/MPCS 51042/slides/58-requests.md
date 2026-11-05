@@ -32,7 +32,6 @@ params = {"latitude": 41.88,
           "longitude": -87.63}
 
 r = requests.get(URL, params=params)
-r.raise_for_status()
 data = r.json()
 ```
 
