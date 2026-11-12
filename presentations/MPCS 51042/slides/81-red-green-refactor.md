@@ -21,9 +21,9 @@
 </svg>
 
 <!-- notes -->
-Hour 1 wrote tests AFTER the code, to protect a refactor. Now we flip it: test-driven development (TDD) writes the test FIRST.
+Last week we wrote tests AFTER the code, to protect a refactor. Now we flip it: test-driven development (TDD) writes the test FIRST.
 Red: write a test for the next small thing the code should do, and run it. It must fail, and fail for the right reason. A test you've never seen fail might not be testing anything.
 Green: write the least code that makes it pass. Even something that looks like cheating (return ["gray"] * 5) counts: the next test will force a real solution. Small steps keep you from building things nobody asked for.
-Refactor: now that it works, make it good: names, duplication, structure. The tests are the safety net from hour 1, so you can change code fearlessly.
+Refactor: now that it works, make it good: names, duplication, structure. The tests are last week's safety net, so you can change code fearlessly.
 Then pick the next small behavior and go around again. Each loop is a few minutes.
-Why bother? You only write code a test asked for; every behavior has a test before it exists; and the tests shape the design (next slides: they'll tell us when we need an object).
+Why bother? You only write code a test asked for; every behavior has a test before it exists; and you get a safety net for free, so refactoring stays cheap.
