@@ -154,6 +154,8 @@ body.peek-preview .slide.is-current > .speaker-peek--preview {
 .thumb-preview .thumb-content .code-sm pre { font-size: 15px; line-height: 1.4; }
 .thumb-preview .thumb-content code { font-size: 22px; }
 .thumb-preview .thumb-content :is(h1, h2, h3) code { font-size: inherit; }
+.thumb-preview .thumb-content .code-xs pre { font-size: 12px; line-height: 1.35; padding: 0.6em 0.9em; }
+.thumb-preview .thumb-content .code-xs pre code { font-size: inherit; }
 .thumb-preview .thumb-content img:not(.fill):not(.fill-below) { max-height: 360px; }
 
 .thumb-preview .thumb-content.slide--center {
@@ -525,6 +527,13 @@ body.peek-preview .slide.is-current > .speaker-peek--preview {
   font-size: clamp(13px, 1.6vmin, 19px);
   line-height: 1.45;
   padding: 0.7em 1em;
+}
+
+/* Smaller still — <div class="code-xs"> fits a whole class beside a second column */
+.slide-content .code-xs pre {
+  font-size: clamp(10px, 1.15vmin, 12px);
+  line-height: 1.35;
+  padding: 0.6em 0.9em;
 }
 
 /* Images */
