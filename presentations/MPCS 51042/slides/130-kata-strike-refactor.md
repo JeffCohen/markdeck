@@ -83,6 +83,7 @@ class Game:
 
 </div>
 
+
 <!-- notes -->
 Refactor, still green. _is_strike(i), to match _is_spare.
 Then look again at the arithmetic. A strike is 10 + the next two rolls: that's the sum of three rolls starting at i. A spare is the two rolls that make 10, plus the next: also the sum of three rolls. An open frame: the sum of two. Slices say it directly.

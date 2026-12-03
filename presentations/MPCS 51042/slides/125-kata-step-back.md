@@ -59,6 +59,7 @@ class Game:
 
 </div>
 
+
 <!-- notes -->
 Green, with test 3 skipped. When a test is hard to pass, the design is telling you something. Don't fight it: skip the new test, get back to green, and refactor.
 The change: roll() just remembers the rolls; score() does the scoring. Both old tests still pass, so the refactoring is safe.

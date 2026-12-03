@@ -87,6 +87,7 @@ class Game:
 
 </div>
 
+
 <!-- notes -->
 Green on the first run. Nothing to change.
 Why: the loop counts ten FRAMES, not rolls. The tenth frame's bonus rolls are still in the list, so they're read as the tenth frame's bonus and never scored as frames of their own. The "special case" was never special.

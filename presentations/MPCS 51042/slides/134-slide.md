@@ -10,6 +10,6 @@ How to get there:
 * Iterative
 
 
-Beware: This is contrary to many AI-driven methodologies!
+This is contrary to many current AI-driven recommendations.
 
 

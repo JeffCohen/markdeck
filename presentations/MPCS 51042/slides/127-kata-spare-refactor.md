@@ -69,5 +69,6 @@ class Game:
 
 </div>
 
+
 <!-- notes -->
 Refactor, still green. The condition needed a comment to explain it, so give it a name instead: _is_spare(i). The leading underscore: a helper, not part of Game's interface (week 6's convention).

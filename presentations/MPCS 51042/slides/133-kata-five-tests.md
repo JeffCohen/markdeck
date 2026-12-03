@@ -1,7 +1,7 @@
 ---
 label: "Bowling Kata (five tests)"
 ---
-# Emergent Design
+# Five Tests
 
 <div class="cols">
 

@@ -87,6 +87,7 @@ class Game:
 
 </div>
 
+
 <!-- notes -->
 Predict before revealing. Twelve strikes: ten frames, plus the two bonus rolls the tenth frame earns. 300 is a perfect game.
 Ask: what do we have to change to make this pass? Most people expect to write the tenth-frame code now: the TenthFrame class from the diagram.

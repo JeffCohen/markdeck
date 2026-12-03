@@ -51,6 +51,7 @@ class Game:
 
 </div>
 
+
 <!-- notes -->
 Refactor, still green. The tests are code too: DRY applies. A fixture makes the Game (week 7's Test Fixtures), and roll_many replaces the loops.
 The production code didn't change. Run the tests after every refactoring step.
